@@ -12,6 +12,7 @@ public class Horse extends Animal {
         stamina = stamina - (distance * 4);
         if (stamina <= 0){
             status = "Состояние усталости";
+            stamina = 0;
             System.out.println("оставшееся выносливость = " + stamina);
             System.out.println("Время на проплыв дистанции = " + time);
             return(-1);

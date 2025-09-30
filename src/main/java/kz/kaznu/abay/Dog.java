@@ -11,6 +11,9 @@ public class Dog extends Animal {
         stamina = stamina - (distance*2);
         if (stamina <= 0){
             status = "Состояние усталости";
+            stamina = 0;
+            System.out.println("оставшееся выносливость = " + stamina);
+            System.out.println("Время на проплыв дистанции = " + time);
             return(-1);
         }
         System.out.println("оставшееся выносливость = " + stamina);

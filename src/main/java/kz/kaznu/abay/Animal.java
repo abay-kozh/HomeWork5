@@ -19,6 +19,9 @@ public class Animal {
         stamina = stamina - distance;
         if (stamina <= 0){
             status = "Состояние усталости";
+            stamina = 0;
+            System.out.println("оставшееся выносливость = " + stamina);
+            System.out.println("Время на пробег дистанции = " + time);
             return(-1);
         }
         System.out.println("оставшееся выносливость = " + stamina);
@@ -32,6 +35,9 @@ public class Animal {
         stamina = stamina - distance;
         if (stamina <= 0){
             status = "Состояние усталости";
+            stamina = 0;
+            System.out.println("оставшееся выносливость = " + stamina);
+            System.out.println("Время на проплыв дистанции = " + time);
             return(-1);
         }
         System.out.println("оставшееся выносливость = " + stamina);
